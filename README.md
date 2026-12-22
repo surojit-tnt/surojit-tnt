@@ -32,8 +32,8 @@ AI/ML & Full-Stack Developer | Building scalable applications with React, FastAP
 ![](https://streak-stats.demolab.com/?user=surojit-tnt&theme=shadow_red&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=surojit-tnt&theme=shadow_red&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=surojit-tnt&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<!-- ## 🏆 GitHub Trophies -->
+<!-- ![](https://github-profile-trophy.vercel.app/?username=surojit-tnt&theme=radical&no-frame=false&no-bg=true&margin-w=4) -->
 
 <!-- ### 🔝 Top Contributed Repo -->
 
